@@ -1,0 +1,323 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Phone Security Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A printable workbook for iPhone and Android: stop spam calls, keep scammers out, pay less every month and make your phone last for years.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a calm, trustworthy sales page for people 60+ and their grown children
+   IDEA the printed workbook on the kitchen table, sold like a well-made book
+   PICTURE the VSL beside the offer card in the hero, then real workbook pages in every fold
+   COLOUR cream paper, deep navy sections, red for buy buttons on light, gold buttons on navy
+   TYPE Playfair Display (the cover's lettering) + Inter
+   LAYOUT laptop: headline across, video left and offer card right; phone: headline, video, offer */
+:root{color-scheme:light;--paper:#f7f1e6;--paper2:#efe6d5;--card:#fffdf8;--ink:#17191f;--mute:#4d5464;--navy:#0b1f3a;--navy2:#12305a;--navy3:#061428;--red:#b3121d;--red2:#8f0e17;--gold:#e9b949;--gold2:#c9952b;--line:#e2d6bf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.06;letter-spacing:-.015em;margin:0;font-weight:800}
+h1{font-size:clamp(42px,6vw,76px)}
+h2{font-size:clamp(32px,4.2vw,54px)}
+h3{font-size:24px;font-weight:700}
+em{font-style:italic;font-weight:700}
+p{margin:0 0 14px}
+a{color:inherit}
+.in{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.promo{background:var(--red);color:#fff;text-align:center;font-size:14px;font-weight:700;letter-spacing:.04em;padding:9px 16px calc(9px) ;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 9px)}
+.promo b{color:#ffd166;font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:30;background:rgba(247,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) 12px max(5vw,16px,env(safe-area-inset-left,0px))}
+header .in{display:flex;align-items:center;gap:22px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo i{width:38px;height:38px;border-radius:8px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 22px 'Playfair Display',serif;font-style:normal}
+.logo b{font:800 18px/1.1 'Playfair Display',serif;display:block}
+.logo small{display:block;font-size:11px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
+nav a{font-size:15px;font-weight:600;text-decoration:none;margin-left:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:12px;padding:16px 28px;font-size:19px;min-height:56px;transition:transform .12s,background .12s;text-align:center}
+.btn:active{transform:translateY(2px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.red{background:var(--red);color:#fff;box-shadow:0 4px 0 var(--red2)}.red:hover{background:var(--red2)}
+.gold{background:linear-gradient(#f4cf6a,var(--gold));color:#1b1405;box-shadow:0 0 0 1px #f6d77f inset,0 8px 24px rgba(233,185,73,.35)}.gold:hover{background:var(--gold)}
+header .btn{white-space:nowrap;padding:9px 16px;font-size:15px;min-height:44px;box-shadow:none}
+.hero{text-align:center;padding-bottom:40px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #d8c7a6;border-radius:30px;padding:6px 16px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--red);background:var(--card);margin-bottom:20px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+.hero h1 em{color:var(--red);display:block}
+.hero .sub{max-width:44em;margin:20px auto 0;font-size:20px;color:var(--mute)}
+.stage{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:40px;text-align:left}
+.vsl{background:var(--navy);border-radius:18px;padding:10px;box-shadow:0 20px 50px rgba(11,31,58,.25)}
+.vsl video{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#000}
+.vsl p{color:#cfd8e8;font-size:14px;margin:10px 6px 2px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.offer{background:var(--card);border:2px solid var(--red);border-radius:18px;padding:26px 26px 20px;position:relative;box-shadow:0 18px 40px rgba(120,20,20,.12)}
+.offer .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;border-radius:20px;padding:5px 14px;white-space:nowrap}
+.offer .k{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--mute);text-transform:uppercase}
+.offer h3{font-size:28px;margin:6px 0 8px}
+.price{display:flex;align-items:baseline;gap:12px;margin:12px 0 4px}
+.price b{font:800 58px/1 'Playfair Display',serif;color:var(--red)}
+.price s{font-size:22px;color:#8a8f99;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.save{font-size:14px;font-weight:800;color:var(--red);margin-bottom:14px}
+.checks{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:9px;font-size:16px}
+.checks li{display:flex;gap:10px;align-items:flex-start}
+.checks li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#efe6d5;color:var(--red);font-weight:900;font-size:13px;display:grid;place-items:center;margin-top:2px}
+.offer .btn{width:100%}
+.fine{font-size:13px;color:var(--mute);text-align:center;margin:10px 0 0}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:30px;font-size:15px;font-weight:600;color:var(--mute)}
+.trust span::before{content:"•";color:var(--red);margin-right:8px}
+.stats{background:var(--navy);color:#fff;padding-block:30px}
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats div{text-align:center;padding:4px 10px;border-left:1px solid #2a4570}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font:800 clamp(34px,4vw,46px)/1.1 'Playfair Display',serif}
+.stats span{font-size:12px;font-weight:700;letter-spacing:.12em;color:#b9c6dc;text-transform:uppercase}
+.note{background:var(--paper2)}
+.note .in{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:start}
+.card-w{background:var(--navy);border-radius:6px;aspect-ratio:4/5;display:grid;place-items:center;box-shadow:0 20px 40px rgba(0,0,0,.18);position:relative;overflow:hidden}
+.card-w::after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(233,185,73,.5);border-radius:3px}
+.card-w b{font:800 150px/1 'Playfair Display',serif;color:var(--gold)}
+.card-w small{position:absolute;bottom:26px;color:#cfd8e8;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--red);text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red)}
+.note h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:24px}
+.note p{color:var(--mute);font-size:19px}
+.sig{font:italic 700 34px 'Playfair Display',serif;color:var(--red);margin-top:10px}
+.deep{background:radial-gradient(120% 90% at 85% 10%,var(--navy2),var(--navy) 55%,var(--navy3));color:#fff}
+.deep .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,70px);align-items:center}
+.deep.flip .in{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.deep.flip .shot{order:-1}
+.deep .ey{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:16px}
+.deep h2 em{display:block;color:var(--gold);font-size:.78em;margin-top:8px}
+.deep p{color:#cfd8e8;font-size:18px;margin-top:20px}
+.buyrow{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:28px}
+.buyrow .price{margin:0}
+.buyrow .price b{color:var(--gold)}
+.buyrow .price s{color:#9fb0cc}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips span{border:1px solid rgba(233,185,73,.6);color:#f5dc9a;border-radius:30px;padding:6px 14px;font-size:14px;font-weight:600}
+.shot{display:flex;justify-content:center}
+.shot img{width:min(100%,430px);border-radius:3px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(1.5deg)}
+.flip .shot img{transform:rotate(-1.5deg)}
+.inside .head{max-width:46em;margin-bottom:34px}
+.inside .head p{color:var(--mute);font-size:20px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.part{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.part small{font-size:13px;font-weight:800;color:var(--gold2)}
+.part h3{font-size:21px;margin:6px 0 8px}
+.part p{font-size:15.5px;color:var(--mute);margin:0}
+.part.x{background:var(--navy);border-color:var(--navy);color:#fff}.part.x p{color:#cfd8e8}.part.x small{color:var(--gold)}
+.center{text-align:center;margin-top:34px}
+.gift .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.gift .shot img{transform:rotate(-2deg);box-shadow:0 24px 50px rgba(0,0,0,.2)}
+.steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 26px;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:14px;font-size:19px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.faq{background:var(--paper2)}
+.faq .in{max-width:860px}
+.faq .eyebrow{justify-content:center}.faq .eyebrow::before{display:none}
+.faq h2{text-align:center;margin-bottom:30px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;padding:18px 22px;font-weight:700;font-size:19px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 22px 8px;color:var(--mute)}
+.final{background:var(--navy);color:#fff;text-align:center}
+.final .in{max-width:780px}
+.final p{color:#cfd8e8;font-size:20px;margin:16px 0 0}
+.final .price{justify-content:center;margin:24px 0 18px}
+.final .price b{color:var(--gold)}.final .price s{color:#9fb0cc}
+footer{background:var(--navy3);color:#9fb0cc;font-size:14px;padding-block:28px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+footer a{color:#cfd8e8;margin-right:16px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:40;width:min(660px,calc(100% - 24px));background:#141b26;color:#fff;border-radius:14px;padding:10px 10px 10px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 16px 40px rgba(0,0,0,.35);transition:transform .3s}
+.dock.on{transform:translate(-50%,0)}
+.dock div{margin-right:auto;font-size:14px;color:#cfd8e8;line-height:1.3}
+.dock b{display:block;font:800 22px 'Playfair Display',serif;color:#fff}
+.dock s{color:#8a93a3;font-size:15px;margin-left:6px;font-family:Inter}
+.dock .btn{padding:10px 18px;font-size:16px;min-height:46px;box-shadow:none}
+.pop{position:fixed;inset:0;z-index:60;background:rgba(6,12,24,.7);display:grid;place-items:center;padding:16px}
+.pop[hidden]{display:none}
+.popc{background:var(--card);border-radius:18px;max-width:760px;width:100%;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);overflow:hidden;position:relative}
+.popc .l{background:var(--navy);display:grid;place-items:center;padding:24px}
+.popc .l img{width:80%;transform:rotate(-4deg);box-shadow:0 16px 30px rgba(0,0,0,.4)}
+.popc .r{padding:34px 30px 28px}
+.popc h2{font-size:clamp(30px,4vw,42px);margin:8px 0 12px}
+.popc p{color:var(--mute);font-size:17px}
+.px{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:#efe6d5;font-size:22px;cursor:pointer}
+.seal{width:100%;border:2px dashed var(--red);border-radius:12px;background:#fff7ef;padding:0;cursor:pointer;position:relative;height:86px;overflow:hidden;margin:6px 0 8px;font:inherit}
+.seal .code{font:800 34px/86px 'Playfair Display',serif;letter-spacing:.08em;color:var(--red)}
+.seal .cover{position:absolute;inset:0;background:var(--red);color:#fff;font-weight:800;font-size:15px;letter-spacing:.1em;display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:clip-path .5s}
+.seal.open .cover{clip-path:polygon(0 0,0 0,0 100%,0 100%)}
+.pop .btn{width:100%;margin-top:8px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+ nav{display:none}
+ .stage,.note .in,.deep .in,.deep.flip .in,.gift .in{grid-template-columns:minmax(0,1fr)}
+ .deep.flip .shot{order:0}
+ .note .card-w{max-width:260px}
+ .stats .in{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+ .stats div:nth-child(3){border-left:0}
+ .popc{grid-template-columns:minmax(0,1fr)}.popc .l{display:none}
+}
+@media(max-width:600px){.lo{display:none}.promo{font-size:13px}body{font-size:17px}.logo small{display:none}.grid{grid-template-columns:minmax(0,1fr)}.btn{width:100%}header .btn{width:auto}.dock div{font-size:12px}.dock b{font-size:19px}.hero .sub{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dock,.seal .cover,.btn{transition:none}}
+</style></head><body>
+
+<div class="promo"><span class="lo">LAUNCH OFFER: </span><s>$37</s> $27 · <span class="lo">LAUNCH PRICE </span>ENDS IN <b id="cd">7d 00:00:00</b></div>
+<header><div class="in">
+ <a class="logo" href="#top"><i>P</i><span><b>The Phone Security Guide</b><small>Printable workbook · iPhone &amp; Android</small></span></a>
+ <nav><a href="#watch">Watch</a><a href="#inside">Inside the workbook</a><a href="#faq">Questions</a></nav>
+ <a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get it, $27</a>
+</div></header>
+
+<section class="band hero" id="top"><div class="in">
+ <span class="pill">PRINT IT AT HOME · ONE STEP AT A TIME</span>
+ <h1>Make your phone safe, cheap and calm. <em>On paper, with a pen.</em></h1>
+ <p class="sub">A printable workbook for iPhone and Android. Stop the spam calls, keep scammers out, pay less every month and make your phone last for years. No videos to pause. No apps to install.</p>
+ <div class="stage" id="watch">
+  <div class="vsl"><video controls preload="metadata" playsinline poster="img/poster.jpg"><source src="vsl.mp4" type="video/mp4"></video><p><span>▶ Watch first: 3 minutes, with captions</span><span>Narrated by Walt</span></p></div>
+  <div class="offer"><span class="tag">LAUNCH PRICE</span>
+   <div class="k">The complete workbook · 2026 edition</div>
+   <h3>The Phone Security Guide</h3>
+   <div class="price"><b>$27</b><s>$37</s></div>
+   <div class="save">You save $10 during the launch</div>
+   <ul class="checks"><li>45 methods, step by step</li><li>iPhone &amp; Android side by side</li><li>38 printable pages + 6 to fill in</li><li>Full plan against spam calls &amp; texts</li><li>One payment · print as many copies as you need</li></ul>
+   <a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get the workbook, $27</a>
+   <p class="fine">PDF · Instant download · Yours to keep</p>
+  </div>
+ </div>
+ <div class="trust"><span>Secure Gumroad checkout</span><span>Instant email delivery</span><span>Print at home on Letter or A4</span><span>7-day money-back guarantee</span></div>
+</div></section>
+
+<section class="stats"><div class="in"><div><b>45</b><span>Step-by-step methods</span></div><div><b>38</b><span>Printable pages</span></div><div><b>6</b><span>Pages you fill in</span></div><div><b>$4.9B</b><span>Lost to scams by 60+ in 2024*</span></div></div></section>
+
+<section class="band note"><div class="in">
+ <div class="card-w"><b>W</b><small>A note from Walt</small></div>
+ <div>
+  <div class="eyebrow">A note from Walt</div>
+  <h2>“I made this because phone videos go too fast for the people who need them most.”</h2>
+  <p>On my channel, the same comments come in every day. “I paused it ten times.” “My phone doesn't have that option.” “The update turned it back on.” People want to get it right. They just need the steps written down, slowly, in big type, on paper they can keep.</p>
+  <p>So that's what this is. Every method I'd show you if we sat at the kitchen table together, with your phone in your hand and a pen in mine. One step per line, a box to tick, and room for your own notes.</p>
+  <p>It won't make you a tech expert. It will make your phone quieter, cheaper and safer, one afternoon at a time.</p>
+  <div class="sig">Walt</div>
+ </div>
+</div></section>
+
+<section class="band deep"><div class="in">
+ <div>
+  <div class="ey">Part 3 + the full spam plan</div>
+  <h2>Stop the spam calls. <em>Six free steps, in order.</em></h2>
+  <p>Your carrier already has a free spam blocker. Most people never turn it on. Add the Do Not Call list, forward scam texts to 7726, clean up a blocked list that's full, and make sure your doctor's office still gets through. Then lock the door with 7 more methods and Walt's 5 scam rules.</p>
+  <div class="buyrow"><div class="price"><s>$37</s><b>$27</b></div><a class="btn gold" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Stop the spam calls →</a></div>
+  <div class="chips"><span>Carrier blocker</span><span>Do Not Call</span><span>7726</span><span>Spam log</span></div>
+ </div>
+ <div class="shot"><img src="img/p24.jpg" alt="The Spam Calls and Texts page of the workbook"></div>
+</div></section>
+
+<section class="band deep flip"><div class="in">
+ <div>
+  <div class="ey">For your exact phone</div>
+  <h2>“My phone doesn't have that option.” <em>Now it does.</em></h2>
+  <p>Settings move with almost every update. A whole page shows where each setting lives on newer and older iPhones, Samsung and Google Pixel, with notes for iPad. Plus four ways to find any setting in ten seconds, and what the orange and green dots at the top of your screen mean.</p>
+  <div class="buyrow"><div class="price"><s>$37</s><b>$27</b></div><a class="btn gold" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get the guide for my phone →</a></div>
+  <div class="chips"><span>iPhone, new &amp; old</span><span>Samsung</span><span>Pixel</span><span>iPad notes</span></div>
+ </div>
+ <div class="shot"><img src="img/p4.jpg" alt="The Your Phone May Look Different page"></div>
+</div></section>
+
+<section class="band deep"><div class="in">
+ <div>
+  <div class="ey">Parts 1 and 2</div>
+  <h2>A smaller bill. <em>A phone that lasts 5+ years.</em></h2>
+  <p>Read your bill line by line with the Bill Audit worksheet, ask for the 55+ plan, compare prepaid plans on the same towers and cancel forgotten subscriptions. Then make the phone last: battery health, charging habits, free up space without losing photos, and replace the battery instead of the phone.</p>
+  <div class="buyrow"><div class="price"><s>$37</s><b>$27</b></div><a class="btn gold" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Start saving →</a></div>
+  <div class="chips"><span>Bill Audit</span><span>55+ plans</span><span>Battery health</span><span>Storage</span></div>
+ </div>
+ <div class="shot"><img src="img/p6.jpg" alt="The My Bill Audit worksheet"></div>
+</div></section>
+
+<section class="band deep flip"><div class="in">
+ <div>
+  <div class="ey">Use it again and again</div>
+  <h2>Updates switch things back on. <em>Ten minutes fixes it.</em></h2>
+  <p>The After Every Update checklist has columns for five updates. Sit down with it after each one and check every switch: tracking, ads, spam filters, theft protection, text size and more. Each line points to the method that fixes it.</p>
+  <div class="buyrow"><div class="price"><s>$37</s><b>$27</b></div><a class="btn gold" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get the checklists →</a></div>
+  <div class="chips"><span>5 updates</span><span>15 checks</span><span>Fridge checklist</span></div>
+ </div>
+ <div class="shot"><img src="img/p37.jpg" alt="The After Every Update checklist"></div>
+</div></section>
+
+<section class="band inside" id="inside"><div class="in">
+ <div class="head"><div class="eyebrow">Inside the workbook</div><h2>7 parts. 45 methods. One afternoon at a time.</h2><p>Every method has the same shape: what's really happening, why the usual way costs you, the exact taps for iPhone and Android, a two-minute habit, and what it saves.</p></div>
+ <div class="grid">
+  <div class="part"><small>Part 1 · 10 methods</small><h3>Pay Less Every Month</h3><p>Your bill line by line, the 55+ plan, prepaid plans, forgotten subscriptions, Lifeline.</p></div>
+  <div class="part"><small>Part 2 · 8 methods</small><h3>Make Your Phone Last 5+ Years</h3><p>Battery health, charging habits, storage, replace the battery, buy smart.</p></div>
+  <div class="part"><small>Part 3 · 7 methods</small><h3>Keep Scammers Out</h3><p>Silence unknown callers, filter scam texts, theft protection, 2-step verification.</p></div>
+  <div class="part x"><small>Extra · 6 steps</small><h3>Spam Calls &amp; Texts</h3><p>Carrier blockers, Do Not Call, 7726, a full blocked list, your doctor's calls.</p></div>
+  <div class="part"><small>Part 4 · 5 methods</small><h3>Stop Being Followed</h3><p>Daily reports, personalized ads, app tracking, location, private browsing.</p></div>
+  <div class="part"><small>Part 5 · 5 methods</small><h3>Easier on Eyes and Ears</h3><p>Bigger text and icons, the magnifier, captions on calls, hearing aids.</p></div>
+  <div class="part"><small>Part 6 · 4 methods</small><h3>Ready for an Emergency</h3><p>Medical ID, Emergency SOS, find a lost phone, a way in for family.</p></div>
+  <div class="part"><small>Part 7 · 6 methods</small><h3>Gmail</h3><p>Smart features off, Undo Send, old connections closed, 3 signs of a fake email.</p></div>
+ </div>
+ <div class="center"><a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get all 45 methods, $27</a></div>
+</div></section>
+
+<section class="band gift" style="background:var(--card)"><div class="in">
+ <div class="shot"><img src="img/p38.jpg" alt="The Fridge Checklist page"></div>
+ <div>
+  <div class="eyebrow">A gift that gets used</div>
+  <h2>Buying it for Mom or Dad?</h2>
+  <ol class="steps"><li>Print it at home or at a print shop.</li><li>Sit down together with their phone and a pen. Do Part 1 and Part 3 first.</li><li>Leave it with them. The Fridge Checklist shows what's done and what's next.</li></ol>
+  <a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get it for them, $27</a>
+ </div>
+</div></section>
+
+<section class="band faq" id="faq"><div class="in">
+ <div class="eyebrow">Questions</div><h2>Before you order</h2>
+ <details open><summary>Is this an e-book or a video course?</summary><p>Neither. It's a workbook: a PDF you download right away and print at home. It's made to sit next to you with a pen while you hold your phone.</p></details>
+ <details><summary>Does it work on my phone?</summary><p>Yes, on iPhone and Android (Samsung, Google Pixel, Motorola and others). Steps are side by side for both. If your screen looks different, the "Your Phone May Look Different" page shows where each setting lives on newer and older models.</p></details>
+ <details><summary>What paper do I need?</summary><p>It's Letter size. On A4, choose "Fit to page" when you print. Black and white is fine.</p></details>
+ <details><summary>How will I receive it?</summary><p>Checkout is handled by Gumroad. You get the download link on screen and by email right after you pay.</p></details>
+ <details><summary>Will I break something?</summary><p>No. Every switch in the workbook can be turned back, and each step tells you exactly what you'll see.</p></details>
+ <details><summary>What if it's not right for me?</summary><p>Reply to your receipt within 7 days and you'll get your money back.</p></details>
+ <div class="center"><a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get the workbook, $27</a></div>
+</div></section>
+
+<section class="band final"><div class="in">
+ <h2>Print it today. Feel the difference this week.</h2>
+ <p>Fewer spam calls, a smaller bill and a phone you trust. 45 methods, 38 pages, one step at a time.</p>
+ <div class="price"><s>$37</s><b>$27</b></div>
+ <a class="btn gold" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Get The Phone Security Guide →</a>
+ <p style="font-size:15px">Instant download · 7-day money-back guarantee</p>
+</div></section>
+
+<footer><div class="in"><span>© 2026 The Phone Security Guide · <a href="https://phonesecurityguide.gumroad.com/">Contact</a><a href="#faq">Refunds</a></span><span>*FBI Internet Crime Complaint Center, 2024 report. Not affiliated with Apple, Google, Samsung or any carrier.</span></div></footer>
+
+<div class="dock" id="dock" aria-hidden="true"><div><b>$27<s>$37</s></b>Launch price · Instant PDF</div><a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true" tabindex="-1">Get the workbook →</a></div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-modal="true" aria-labelledby="poph"><div class="popc">
+ <button class="px" id="popx" aria-label="Close">×</button>
+ <div class="l"><img src="img/p1.jpg" alt=""></div>
+ <div class="r"><div class="eyebrow">Before you go</div><h2 id="poph">Take another 10% off.</h2><p>A small thank-you for looking after your phone. Tap the seal to reveal your code.</p>
+  <button class="seal" id="seal"><span class="code">WALT10</span><span class="cover">TAP TO REVEAL YOUR CODE</span></button>
+  <a class="btn red" href="https://phonesecurityguide.gumroad.com/l/phone-security-guide?wanted=true">Use it at checkout →</a><p class="fine">Enter the code on the Gumroad checkout page.</p></div>
+</div></div>
+
+<script>{
+const end=Date.UTC(2026,11,4,4,59,0); /* Dec 3, 2026, 11:59 PM New York */
+const cd=document.getElementById('cd');
+const tick=()=>{let s=Math.max(0,Math.floor((end-Date.now())/1000));const d=Math.floor(s/86400);s%=86400;const p=n=>String(n).padStart(2,'0');cd.textContent=(d?d+'d ':'')+p(Math.floor(s/3600))+':'+p(Math.floor(s%3600/60))+':'+p(s%60);if(end<=Date.now()){cd.parentElement.textContent='THE PHONE SECURITY GUIDE · PRINTABLE WORKBOOK FOR IPHONE & ANDROID';}};
+tick();setInterval(tick,1000);
+const dock=document.getElementById('dock');
+const onScroll=()=>{const on=scrollY>900&&scrollY<document.body.scrollHeight-innerHeight-400;dock.classList.toggle('on',on);dock.setAttribute('aria-hidden',!on);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const pop=document.getElementById('pop');let shown=false;
+try{shown=sessionStorage.getItem('psg-pop')==='1'}catch(e){}
+const show=()=>{if(shown)return;shown=true;try{sessionStorage.setItem('psg-pop','1')}catch(e){}pop.hidden=false;document.getElementById('popx').focus();};
+document.addEventListener('mouseout',e=>{if(!e.relatedTarget&&e.clientY<8&&scrollY>600)show();});
+const close=()=>{pop.hidden=true};
+document.getElementById('popx').onclick=close;
+pop.addEventListener('click',e=>{if(e.target===pop)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.getElementById('seal').onclick=e=>e.currentTarget.classList.add('open');
+}</script>
+<script src="https://gumroad.com/js/gumroad.js"></script>
+</body></html>
